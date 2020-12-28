@@ -8,4 +8,9 @@ Example
 
 	$users = $sqli->list('SELECT * FROM users');
 
-Use [Request](https://github.com/Stilmark/Database/wiki/Sqli-Class-Request-Methods) methods to execute and return results.
+Use [[Request|Sqli Class Request Methods]] and [[Query|Sqli Class Query Methods]] methods to execute and return results.
+
+## Methods ##
+
+- [[Sqli Class Request Methods]]
+- [[Sqli Class Query Methods]]
