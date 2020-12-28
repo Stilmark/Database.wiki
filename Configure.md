@@ -1,4 +1,11 @@
-Database connection credentials should be passed using `$_ENV` variables: DB_HOST, DB_DATABASE,  DB_USERNAME, DB_PASSWORD. These can ideally be stored in the project's `.env` file.
+Database connection credentials should be passed using `$_ENV` variables: DB_HOST, DB_DATABASE,  DB_USERNAME, DB_PASSWORD. 
+
+These can ideally be stored in the project's `.env` file, which is loaded into your project using.
+
+	use Symfony\Component\Dotenv\Dotenv;
+
+	$dotenv = new Dotenv();
+	$dotenv->load(__DIR__.'/.env');
 
 ### ENV configuration file ###
 
