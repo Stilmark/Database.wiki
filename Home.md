@@ -1,1 +1,1 @@
-Welcome to the Database wiki!
+This package contains the class **Sqli()** for querying databases and returning results. In addition a query builder or abstraction layer [Dba()](https://github.com/Stilmark/Database/wiki/Dba-Class) makes it possible to generate queries with a cleaner code.
