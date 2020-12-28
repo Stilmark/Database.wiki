@@ -1,4 +1,4 @@
-Database connection credentials should be passed using `$_ENV` variables: DB_HOST, DB_DATABASE,  DB_USERNAME, DB_PASSWORD. 
+Database connection credentials should be set using `$_ENV` variables: DB_HOST, DB_DATABASE,  DB_USERNAME, DB_PASSWORD. 
 
 These can ideally be stored in the project's `.env` file, which can be loaded using [Dotenv](https://github.com/symfony/dotenv):
 
