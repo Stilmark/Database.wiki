@@ -11,10 +11,10 @@ Database connection credentials should be passed using `$_ENV` variables: DB_HOS
 
 ## Usage ##
 
-- [Dba Class](https://github.com/Stilmark/Database/wiki/Dba-Class)
-- [Dba Class Set Methods](https://github.com/Stilmark/Database/wiki/Dba-Class-Set-Methods)
-- [Dba Class Request Methods](https://github.com/Stilmark/Database/wiki/Dba-Class-Request-Methods)
+- [[Dba Class]]
+- [[Dba Class Set Methods]]
+- [[Dba Class Request Methods]]
 
-- [Sqli Class](https://github.com/Stilmark/Database/wiki/Sqli-Class)
-- [Sqli Class Request Methods](https://github.com/Stilmark/Database/wiki/Sqli-Class-Request-Methods)
-- [Sqli Class Query Methods](https://github.com/Stilmark/Database/wiki/Sqli-Class-Query-Methods)
+- [[Sqli Class]]
+- [[Sqli Class Request Methods]]
+- [[Sqli Class Query Methods]]
