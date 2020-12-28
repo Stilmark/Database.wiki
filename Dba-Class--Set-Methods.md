@@ -1,5 +1,3 @@
-## Dba Set Methods ##
-
 ### table( *string* ) ###
 
 Set the name of the table to query.
