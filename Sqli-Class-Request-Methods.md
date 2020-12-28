@@ -3,6 +3,9 @@ You can request rows from the database using SQL statements and format the outpu
 - [row()](#row-sql-)
 - [list()](#list-sql-)
 - [listId()](#listid-sql--key--id--)
+- [groupId()](#groupid-sql--key--id--)
+- [keys()](#keys-sql-)
+- [values()](#values-sql-)
 
 ### row( $sql ) ###
 
