@@ -1,7 +1,8 @@
 You can request rows from the database using SQL statements and format the output using these methods.
 
 - [row()](#row-sql-)
-- [list()[(#list-sql-)
+- [list()](#list-sql-)
+- [listId()](#listid-sql--key--id--)
 
 ### row( $sql ) ###
 
