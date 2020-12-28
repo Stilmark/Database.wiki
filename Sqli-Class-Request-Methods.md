@@ -1,5 +1,7 @@
 You can request rows from the database using SQL statements and format the output using these methods.
 
+- [row](#row-sql-)
+
 ### row( $sql ) ###
 
 Request a single row.
