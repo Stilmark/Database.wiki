@@ -17,6 +17,23 @@ Result:
 }
 ```
 
+### rowId( _int_ ) ###
+
+Request a single row.
+
+	$user = $db->table('users')->rowId(2);
+	
+Result:
+
+```json
+{
+  "id": "2",
+  "firstName": "Lars",
+  "lastName": "Ulrich",
+  "email": "lars@metal.com"
+}
+```
+
 ### list() ###
 
 Request multiple rows.
