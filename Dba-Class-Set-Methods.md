@@ -26,7 +26,7 @@ or Mysql functions like CURDATE() or DATE_SUB(). For example `WHERE created = CU
 
 	$db->where(['created' => 'CURDATE()']);
 	
-or using operators in combination with the column key (seperated by colon). For example `WHERE id >= 1` or `WHERE email LIKE '%.com'`
+or using operators in combination with the column key (separated by colon). For example `WHERE id >= 1` or `WHERE email LIKE '%.com'`
 
 	$db->where(['id : >=' => 1]);
 	
