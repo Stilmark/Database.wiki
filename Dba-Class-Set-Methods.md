@@ -27,13 +27,13 @@ or Mysql functions like CURDATE() or DATE_SUB(). For example `WHERE created = CU
 	$db->where(['created' => 'CURDATE()']);
 	
 or using operators in combination with the column key (separated by colon). For example:
-`WHERE id >= 1` or `WHERE email LIKE '%.com'`. The default operator is `=`. 
+`WHERE id >= 1` or `WHERE email LIKE '%.com'`. 
 
 	$db->where(['id : >=' => 1]);
 	
 	$db->where(['email : like' => '%.com']);
 
-Supported operators `=, !=, <, >, <=, >=, LIKE, NOT LIKE, IS, IS NOT`
+Supported operators `=, !=, <, >, <=, >=, LIKE, NOT LIKE, IS, IS NOT`. The default operator is `=`. 
 
 ### orderBy( *string* | *array* ) ###
 
