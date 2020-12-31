@@ -14,3 +14,4 @@ Use [Set](https://github.com/Stilmark/Database/wiki/Dba-Class-Set-Methods) and [
 
 - [[Dba Class Set Methods]]
 - [[Dba Class Request Methods]]
+- [[Dba Class Put Methods]]
