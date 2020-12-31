@@ -33,7 +33,7 @@ or using operators in combination with the column key (separated by colon). For 
 	
 	$db->where(['email : like' => '%.com']);
 
-Supported operators `=, <, >, <=, >=, LIKE, NOT LIKE, !=, IS NOT`
+Supported operators `=, !=, <, >, <=, >=, LIKE, NOT LIKE, IS, IS NOT`
 
 ### orderBy( *string* | *array* ) ###
 
