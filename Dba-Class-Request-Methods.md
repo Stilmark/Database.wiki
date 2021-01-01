@@ -61,4 +61,29 @@ Result:
 
 ### listId( [$key = 'id'] ) ###
 
+Request multiple rows into array indexed by column value. Default key id `id`.
+
+	$users = $db->table('users')->where(['created : IS NOT' => null])->listId('created');
+
+Result:
+
+```json
+{
+  "2020-12-24": {
+    "id": "2",
+    "firstName": "Lars",
+    "lastName": "Ulrich",
+    "email": "lars@metal.com",
+    "created": "2020-12-24"
+  },
+  "2020-12-28": {
+    "id": "3",
+    "firstName": "Hans",
+    "lastName": "Nickerdorph",
+    "email": "hans@nicksport.com",
+    "created": "2020-12-28"
+  }
+}
+```
+
 ### groupId( [$key = 'id'] ) ###
