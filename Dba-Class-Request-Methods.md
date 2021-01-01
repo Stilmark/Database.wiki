@@ -84,13 +84,47 @@ Result:
 }
 ```
 
-
 ### listId( [$key = 'id'] ) ###
 
-_Alias of list()_
-
-Default key id `id`.
-
-
+_Alias of list()_. Default key is `id`.
 
 ### groupId( [$key = 'id'] ) ###
+
+Request multiple rows into array grouped by column values. Default key is `id`. 
+
+	$users = $db->table('users')->groupId('category');
+	
+Result:
+
+```json
+{
+  "client": [
+    {
+      "id": "1",
+      "firstName": "Hans",
+      "lastName": "Gruber",
+      "email": "hans@gruber.com",
+      "category": "client",
+      "created": null
+    },
+    {
+      "id": "3",
+      "firstName": "Hans",
+      "lastName": "Nickerdorph",
+      "email": "hans@nicksport.com",
+      "category": "client",
+      "created": "2020-12-28"
+    }
+  ],
+  "partner": [
+    {
+      "id": "2",
+      "firstName": "Lars",
+      "lastName": "Ulrich",
+      "email": "lars@metal.com",
+      "category": "partner",
+      "created": "2020-12-24"
+    }
+  ]
+}
+```
