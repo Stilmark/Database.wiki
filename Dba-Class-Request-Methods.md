@@ -34,7 +34,7 @@ Result:
 }
 ```
 
-### list() ###
+### list( [$key] ) ###
 
 Request multiple rows.
 
@@ -59,9 +59,7 @@ Result:
 ]
 ```
 
-### listId( [$key = 'id'] ) ###
-
-Request multiple rows into array indexed by column value. Default key id `id`.
+Use optional column name (key) to request multiple rows into array indexed by column value.
 
 	$users = $db->table('users')->where(['created : IS NOT' => null])->listId('created');
 
@@ -85,5 +83,14 @@ Result:
   }
 }
 ```
+
+
+### listId( [$key = 'id'] ) ###
+
+_Alias of list()_
+
+Default key id `id`.
+
+
 
 ### groupId( [$key = 'id'] ) ###
