@@ -1,8 +1,8 @@
-You can request rows from the database by building queries programatically and format the output using these methods.
+You can return rows from the database by building queries programatically and format the output using these methods.
 
 ### row() ###
 
-Request a single row.
+Return a single row.
 
 	$user = $db->table('users')->row();
 	
@@ -19,7 +19,7 @@ Result:
 
 ### rowId( _int_ ) ###
 
-Request a single row.
+Return a single row using ID.
 
 	$user = $db->table('users')->rowId(2);
 	
@@ -36,7 +36,7 @@ Result:
 
 ### list( [$key] ) ###
 
-Request multiple rows.
+Return multiple rows.
 
 	$users = $db->table('users')->where(['id : >' => 1])->list();
 	
@@ -59,7 +59,7 @@ Result:
 ]
 ```
 
-Use optional column name (key) to request multiple rows into array indexed by column value.
+Use optional column name (key) to return multiple rows into array indexed by column value.
 
 	$users = $db->table('users')->where(['created : IS NOT' => null])->listId('created');
 
@@ -90,7 +90,7 @@ _Alias of list()_. Default key is `id`.
 
 ### groupId( [$key = 'id'] ) ###
 
-Request multiple rows into array grouped by column values. Default key is `id`. 
+Return multiple rows into array grouped by column values. Default key is `id`. 
 
 	$users = $db->table('users')->groupId('category');
 	
