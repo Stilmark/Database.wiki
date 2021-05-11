@@ -1,8 +1,8 @@
 You can return rows from the database by building queries programatically and format the output using these methods.
 
-### row() ###
+### row( [int $id] ) ###
 
-Return a single row.
+Return a single row. Optionally include row id `similar to the method rowId()`.
 
 	$user = $db->table('users')->row();
 	
@@ -17,7 +17,7 @@ Result:
 }
 ```
 
-### rowId( _int_ ) ###
+### rowId( int $id ) ###
 
 Return a single row using ID.
 
